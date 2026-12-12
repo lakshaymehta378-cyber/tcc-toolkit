@@ -17,6 +17,7 @@
 | Capital repayment | Months 13–24: **4 quarterly instalments of QAR 12,500** (months 15, 18, 21 and 24). The company may repay everything early, with no penalty, after month 12 |
 | Return after repayment starts | The 10% shrinks with the money still owed (e.g. 75% of the QAR 50,000 still owed = 7.5%) |
 | Expected total to investor, base case | QAR 50,000 back + about **QAR 30,000** profit share over 2 years |
+| Alternative (Option B) | Investor's money also pays the setup costs: share rises to 12% of gross profit and repayment runs to month 30 (see section 8) |
 | Paperwork | Notarised Investment & Profit-Participation Agreement + personal guarantee from both partners for repayment of the capital |
 
 Why "10% of gross profit" and not "10% of invoice value": event branding and corporate gifts earn about 25–35% margin. Giving away 10% of the invoice would take 40% of the profit and leave the company unable to repay the capital (see section 7).
@@ -142,7 +143,7 @@ Register every activity at the start; adding them later costs fees and time.
 2. If the investor's money pays for the office and licences, only about QAR 10,000–15,000 is left for jobs, which carries just 2–3 jobs at a time.
 3. Partners who put in their own cash are taken more seriously by banks, the investor and MOCI.
 
-If the partners cannot cover setup costs, agree in writing how much of the investor's money may be used for setup. Expect slower growth in year 1.
+If the partners cannot cover setup costs, use **Option B** (section 8): the investor's money pays for setup as well, on adjusted terms.
 
 ---
 
@@ -172,8 +173,8 @@ Name: **Investment and Profit-Participation Agreement**, drafted by a Qatar lawy
 
 1. **Parties:** the company (signed by the manager), both partners (as guarantors), and the investor.
 2. **Amount and transfer:** QAR 50,000 by bank transfer within 7 days of signing; agreement effective from the date the money is received.
-3. **Nature of the money:** financing for the company's projects. It is **not** share capital, and the investor is **not** a partner or shareholder and has no ownership, voting or management rights. (Important, see section 8.)
-4. **Purpose:** project working capital only (as in section 5).
+3. **Nature of the money:** financing for the company's projects. It is **not** share capital, and the investor is **not** a partner or shareholder and has no ownership, voting or management rights. (Important, see section 9.)
+4. **Purpose:** project working capital only (as in section 5). Under Option B, also the setup costs listed in a budget annex (section 8).
 5. **Term:** 24 months from receipt.
 6. **Lock-in:** 12 months. The investor cannot ask for the money back in this period, except on an event of default (point 13).
 7. **Profit participation:** 10% of the **gross profit** of every project invoiced during the term.
@@ -194,7 +195,7 @@ Name: **Investment and Profit-Participation Agreement**, drafted by a Qatar lawy
     - false reports
     - the company closing or its CR being cancelled
     - the partners selling the company or transferring its business without repaying first
-14. **Personal guarantee:** both partners jointly guarantee repayment of the **capital** if the company cannot pay. The lawyer must check how this guarantee sits with point 3 and with the Civil Code rule on loans (see section 8).
+14. **Personal guarantee:** both partners jointly guarantee repayment of the **capital** if the company cannot pay. The lawyer must check how this guarantee sits with point 3 and with the Civil Code rule on loans (see section 9).
 15. **Death, incapacity or leaving Qatar:**
     - Investor: payments continue to their legal heirs or a nominated bank account.
     - Partner: the other partner and the company remain bound; the company may repay early.
@@ -202,8 +203,8 @@ Name: **Investment and Profit-Participation Agreement**, drafted by a Qatar lawy
     - confidentiality
     - no contacting clients or suppliers in the company's name
     - no competing use of the company's client list during the term plus 12 months
-17. **No security cheques:** payments are by bank transfer. The agreement itself is the security (see section 8).
-18. **Taxes:** if the investor is not tax-resident in Qatar, any withholding tax required by law is deducted (see section 8).
+17. **No security cheques:** payments are by bank transfer. The agreement itself is the security (see section 9).
+18. **Taxes:** if the investor is not tax-resident in Qatar, any withholding tax required by law is deducted (see section 9).
 19. **Extension:** after month 24, both sides may sign a new agreement for further funding on new terms.
 20. **Disputes:** discussion for 30 days, then mediation, then the Qatar courts (or Qatar International Center for Conciliation and Arbitration). The Arabic text governs.
 
@@ -269,7 +270,80 @@ Of that, QAR 30,000 goes to the repayment reserve (20% of gross profit), and the
 
 ---
 
-## 8. Legal points to get right
+<div style="page-break-before: always"></div>
+
+## 8. Option B: the investor's money also pays for setup
+
+Under Option B, the partners need almost no cash of their own: about QAR 35,000 of the investor's QAR 50,000 pays for registration, licences and the first-year office, and about QAR 15,000 stays as working capital for jobs. The investor carries more risk, because setup money is spent and cannot be recovered from clients, so the terms are adjusted.
+
+**How the QAR 50,000 is used**
+
+| Use | QAR |
+| --- | --- |
+| MOCI registration, trade name, activities, commercial licence | 4,000 |
+| Foreign-ownership approval (100% route) | 5,000 |
+| Ministry of Culture licence (if required) | 5,000 |
+| Chamber of Commerce, establishment ID | 700 |
+| Notary, PRO and lawyer (agreement) | 6,500 |
+| Business-centre office, first year | 12,000 |
+| Company profile, logo, website, samples | 2,000 |
+| **Setup subtotal (hard cap)** | **35,200** |
+| **Working capital for jobs** | **14,800** |
+| **Total** | **50,000** |
+
+To stay inside the cap, choose the cheapest business-centre office and keep design and website simple. Any setup cost above QAR 35,000 is paid by the partners, 50/50.
+
+**Proposed terms (changes from Option A)**
+
+| Term | Option A: partners pay setup | Option B: investor money pays setup |
+| --- | --- | --- |
+| Partners' own cash needed | QAR 35,000–55,000 | Only costs above the QAR 35,000 cap |
+| Working capital for jobs | QAR 50,000 | about QAR 15,000 |
+| Jobs the company can carry at once | about 10 | about 3 (50% advance on every job is essential) |
+| Investor's share | 10% of gross profit | **12% of gross profit** (more risk) |
+| Lock-in | 12 months | 12 months |
+| Capital repayment | 4 quarterly instalments of QAR 12,500, months 15–24 | **6 quarterly instalments of QAR 8,333, months 15–30** |
+| Agreement term | 24 months | 30 months |
+| Investor's risk | Lower: money sits in jobs and client receivables | Higher: QAR 35,000 is spent on setup |
+
+**Numbers under Option B (base case, adjusted)**
+
+Assumptions:
+- Less working capital means fewer jobs in year 1: about 50 jobs (6, 12, 15 and 17 a quarter) at QAR 8,000 average and 25% margin.
+- Profits stay in the company, so by year 2 it reaches 10 jobs a month, as in Option A.
+- Year-1 running costs are about QAR 35,000, because the first-year office and licences were prepaid from setup.
+
+| Period | Gross profit (QAR) | Capital outstanding | Investor share at 12% (QAR) | Capital repaid (QAR) |
+| --- | --- | --- | --- | --- |
+| Year 1 (lock-in) | 100,000 | 100% | 12,000 | 0 |
+| Q5 (months 13–15) | 60,000 | 100% | 7,200 | 8,333 |
+| Q6 (months 16–18) | 60,000 | 83% | 6,000 | 8,333 |
+| Q7 (months 19–21) | 60,000 | 67% | 4,800 | 8,333 |
+| Q8 (months 22–24) | 60,000 | 50% | 3,600 | 8,333 |
+| Q9 (months 25–27) | 60,000 | 33% | 2,400 | 8,333 |
+| Q10 (months 28–30) | 60,000 | 17% | 1,200 | 8,335 |
+| **Total** | | | **37,200** | **50,000** |
+
+**Investor's total, Option B:** QAR 50,000 back + about QAR 37,200 profit share = **QAR 87,200 over 30 months** (Option A: QAR 80,000 over 24 months).
+
+**Company year 1, Option B:**
+- QAR 100,000 gross profit
+- − QAR 35,000 running costs
+- − QAR 12,000 investor share
+- = **QAR 53,000 profit before tax**
+
+Of that, QAR 20,000 goes to the repayment reserve (20% of gross profit). The rest stays in the company to grow working capital; partners take no salary in year 1.
+
+**Extra protections the investor will expect, and the agreement should include**
+
+- A **setup budget annex** (the table above). Setup money is released only against quotes and invoices, and every receipt is shared with the investor.
+- Setup assets (office deposit, licences, website, samples) are listed. If the company closes in the first 12 months, any refundable deposits go to the investor first.
+- The partners' personal guarantee matters more here. The lawyer must still check that it does not turn the deal into an interest-bearing loan (section 9).
+- The investor may ask for a first-instalment date earlier than month 15 if year 1 goes well. Allow early repayment without penalty after month 12, as in Option A.
+
+**Middle option:** the partners pay half the setup (about QAR 17,500, so QAR 8,750 each) and the investor's money covers the rest. That leaves about QAR 32,500 for jobs, and the investor's share can stay at 10–11% with repayment over months 15–27.
+
+## 9. Legal points to get right
 
 1. **Keep the investor clearly "not a partner".** The Commercial Companies Law (Law No. 11 of 2015) treats people who share profits under a company contract as partners, and forbids clauses that exclude a partner from losses. The agreement must therefore state that the money is project financing, not capital, and that the investor has no ownership, voting or management rights. Otherwise a court could treat the investor as a partner.
 2. **Do not call it a loan with interest.** Under Article 568 of Qatar's Civil Code, a private (non-bank) loan that requires repayment of more than the amount lent is void as to the extra. A "10% fixed interest" loan from an individual is therefore risky for the investor. A **variable share of actual project profit** (which can be zero) is the safer structure, and it also fits Islamic (mudaraba-style) finance principles. The lawyer must confirm that combining a profit share with a personal guarantee of the capital does not make the deal look like an interest loan. If it does, the fix is usually to limit the guarantee to cases of misconduct, misuse of funds or breach.
@@ -285,7 +359,7 @@ Of that, QAR 30,000 goes to the repayment reserve (20% of gross profit), and the
 
 ---
 
-## 9. Documents required
+## 10. Documents required
 
 **A. Company setup (two partners)**
 - Passport and QID copies, photos
@@ -327,7 +401,7 @@ Of that, QAR 30,000 goes to the repayment reserve (20% of gross profit), and the
 
 ---
 
-## 10. Objections and risks
+## 11. Objections and risks
 
 | Objection / risk | Answer |
 | --- | --- |
@@ -344,7 +418,7 @@ Of that, QAR 30,000 goes to the repayment reserve (20% of gross profit), and the
 
 ---
 
-## 11. Step-by-step start
+## 12. Step-by-step start
 
 **Weeks 1–2: agree**
 - [ ] Both partners request employer NOCs
@@ -376,12 +450,12 @@ Of that, QAR 30,000 goes to the repayment reserve (20% of gross profit), and the
 
 ---
 
-## 12. Decisions still open
+## 13. Decisions still open
 
 1. Does the investor accept **10% of gross profit**, or insist on a share of invoice value?
 2. Capital back in **4 instalments (months 15–24)** or **one payment at month 24**?
 3. Will the partners give a **full personal guarantee** of the capital, or only for misconduct (lawyer to advise)?
-4. Do the partners pay the setup costs from their own money?
+4. **Option A** (partners pay setup, investor money for projects) or **Option B** (investor money pays setup too)?
 5. Is the investor resident in Qatar (affects withholding tax)?
 6. 100% foreign ownership, or a Qatari partner at 51%?
 
