@@ -1,4 +1,4 @@
-# Printing & Branding Agency, Qatar: Start-up and Investor Plan
+# Event Branding & Corporate Gifts Company, Qatar: Start-up and Investor Plan
 
 *Draft content, 12 December 2026. All fees and legal points are approximate and must be confirmed with MOCI, the Ministry of Culture, the General Tax Authority and a Qatar-licensed lawyer before signing or paying.*
 
@@ -19,31 +19,46 @@
 | Expected total to investor, base case | QAR 50,000 back + about **QAR 30,000** profit share over 2 years |
 | Paperwork | Notarised Investment & Profit-Participation Agreement + personal guarantee from both partners for repayment of the capital |
 
-Why "10% of gross profit" and not "10% of invoice value": printing mediation earns about 20–30% margin. Giving away 10% of the invoice would take 40% of the profit and leave the company unable to repay the capital (see section 7).
+Why "10% of gross profit" and not "10% of invoice value": event branding and corporate gifts earn about 25–35% margin. Giving away 10% of the invoice would take 40% of the profit and leave the company unable to repay the capital (see section 7).
 
 ---
 
-## 2. Business model: printing and branding mediator
+## 2. Business model: event branding and corporate gifts
 
-The company does not own any machines. It wins the order, has an established printer or fabricator do the work, and invoices the client in its own name.
+The company does not own any machines. It focuses on two lines only, **event branding** and **corporate gifts**: it wins the order, has an established fabricator or gift supplier do the work, and invoices the client in its own name. General commercial printing (brochures, business cards, stationery) is not offered.
 
 **What we sell**
 
-- Printing: brochures, flyers, business cards, letterheads, catalogues, packaging, stickers, labels
-- Large-format: roll-ups, banners, backdrops, flags, hoardings, vehicle wraps, window graphics
-- Signage: shop signs, 3D letters, office wayfinding, acrylic and light boxes
-- Corporate gifts and promotional items: pens, mugs, bags, notebooks, uniforms with logo printing
-- Event branding: stage backdrops, photo walls, booth graphics, entrance arches
-- Design: logo, brand identity, artwork preparation (freelance designer)
+*Event branding*
+
+- Stage backdrops, photo walls, step-and-repeat walls, entrance arches
+- Exhibition booth graphics and kiosk branding
+- Roll-ups, banners, flags, pop-up counters, podium branding
+- Event signage and wayfinding, registration desks, table branding
+- Venue, mall and vehicle branding for launches and campaigns
+- Seasonal branding: Ramadan, Eid, Qatar National Day, year-end
+
+*Corporate gifts and promotional items*
+
+- Branded giveaways: pens, notebooks, mugs, drinkware, bags, power banks, USB drives
+- Premium gift sets and executive gifts (leather, desk items, tech accessories)
+- Event and conference kits: lanyards, badges, delegate bags, welcome packs
+- Branded apparel: T-shirts, caps, polo shirts, uniforms for events
+- Seasonal gift boxes and hampers: Ramadan, Eid, National Day, year-end
+- Custom packaging for gift sets
+
+*Supporting service*
+
+- Design: event branding artwork, 3D mock-ups, gift packaging design (freelance designer)
 
 **How we make money**
 
 | Product | Our usual margin on supplier cost |
 | --- | --- |
-| Offset / digital printing | 15–25% |
-| Large-format and event branding | 25–35% |
-| Signage | 20–30% |
-| Corporate gifts | 20–40% |
+| Event branding (backdrops, booths, banners) | 25–35% |
+| Event signage and installation | 20–30% |
+| Standard branded giveaways | 20–35% |
+| Premium gift sets and seasonal hampers | 30–50% |
 | Design (freelancer) | 40–60% |
 
 Working figure used in this plan: **average job QAR 8,000, gross margin 25% (QAR 2,000 gross profit per job).**
@@ -55,7 +70,7 @@ Working figure used in this plan: **average job QAR 8,000, gross margin 25% (QAR
 3. Send our quotation within 48 hours: supplier cost + margin, validity 15 days, payment terms written in.
 4. Client issues an LPO (purchase order) and pays a **50% advance**. Without an LPO, nothing starts.
 5. Issue our own PO to the supplier; pay the supplier's deposit from the client's advance.
-6. Check proof / sample before mass production; client signs the proof.
+6. Check artwork proof (branding) or an approved sample (gifts) before production; client signs the proof or sample.
 7. Check quality at the supplier before delivery; photograph the work.
 8. Deliver or install; client signs the delivery note.
 9. Invoice the balance the same day; follow up at 30, 45 and 60 days.
@@ -85,20 +100,21 @@ With advances, QAR 50,000 can carry about 10 jobs at the same time; without adva
 - Best case: MOCI approves 100% foreign ownership for the chosen activities, so each partner holds 50%.
 - If MOCI refuses: a Qatari partner holds 51%, each of you holds 24.5%, and a notarised side agreement splits profit 50/50 between you after the Qatari partner's fixed annual fee.
 
-**About "trading":** a trading licence covers buying goods and reselling them. That fits printed products (you buy the printed banner from the printer and resell it). Design, branding and installation are services, so register both kinds:
+**About "trading":** a trading licence covers buying goods and reselling them. That fits gifts and branding materials (you buy the branded items or event graphics from the supplier and resell them). Design and installation are services, so register both kinds:
 
 | Activity to ask for (exact MOCI wording to be chosen) | Covers |
 | --- | --- |
-| Trading in printed materials, advertising and promotional materials | Reselling printing, banners, signage, gifts |
+| Trading in gifts, promotional items and advertising materials | Reselling corporate gifts, giveaways, banners and event graphics |
 | Advertising agency / advertising design services | Design, branding, campaign work |
-| Installation of advertising signs (if you will install) | Fitting signage and event branding |
+| Installation of advertising signs and event decorations | Fitting backdrops, booth graphics and event signage |
 
 Register every activity at the start; adding them later costs fees and time.
 
 **Other licences and permits**
 
 - **Ministry of Culture licence:** advertising and PR businesses may need a Ministry of Culture licence. In 2024 its fee was reported cut to QAR 5,000 to issue and QAR 5,000 to renew. Check whether your activity codes need it.
-- **Printing press licence:** not needed by us, because we don't print. But the printers we use must hold one. Ask every supplier for a copy.
+- **Suppliers' licences:** we don't produce anything ourselves, so we need no production licence. The fabricators and gift-branding workshops we use must hold their own licences (including a printing licence where they print logos). Ask every supplier for a copy.
+- **Gift products:** food hampers (dates, chocolates, sweets) must meet food-labelling and expiry rules, so buy them only from licensed food suppliers. Electronic gifts (power banks, chargers) should carry the required conformity marks.
 - **Outdoor advertising permit:** any sign or advertisement outside needs a municipal permit, applied for through the Single Window (reported to take about 3 days). Each permit is temporary, and **Arabic must be the main language** on the ad. Write into every quote who applies for the permit (normally the client or the installer) and who pays for it.
 
 **Partners who are still employed:** each partner needs a written NOC from their employer before registration. The company also needs a manager who can sign at MOCI and the bank. That can be a partner whose NOC explicitly allows it, a partner who moves their sponsorship to the company, or a hired manager.
@@ -348,10 +364,10 @@ Of that, QAR 30,000 goes to the repayment reserve (20% of gross profit), and the
 - [ ] Set up the Project Register and the quarterly report format
 
 **Weeks 6–10: suppliers and sales**
-- [ ] Sign up 2 suppliers per category (printing, large-format, signage, gifts); collect their licences and price lists
+- [ ] Sign up 2 suppliers per category (event fabrication, large-format graphics, giveaways and apparel, premium gifts and packaging); collect their licences and price lists
 - [ ] Company profile, samples, website, Google Business Profile, LinkedIn, Instagram
 - [ ] Register as a vendor with 20–30 companies, hotels, malls, schools and event organisers
-- [ ] Pitch seasonal packages (Ramadan, Eid, National Day on 18 December, back to school)
+- [ ] Pitch seasonal event-branding and gift packages (Ramadan, Eid, National Day on 18 December, year-end corporate gifts)
 
 **Month 3 onwards: run**
 - [ ] Target 3 jobs a month by month 3, 6 by month 6, 8 by month 9
